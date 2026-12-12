@@ -22,9 +22,12 @@ From the checkout root, provide your own locally prepared donor dump:
 ./device/xiaomi/emerald/extract-files.sh /absolute/path/to/dump
 ```
 
-The inherited lists currently describe OS3.0.305.0.WNFMIXM. The migration to
-OS3.0.308.0.WNFMIXM is not complete. Extraction generates vendor build descriptions
-and local binary output; this repository alone is not a ready-to-build vendor tree.
+The device list now selects OS3.0.308.0.WNFMIXM. This public repository remains
+metadata-only. Authorized project builders can use the separate private
+`emeraldhos3/vendor_xiaomi_emerald` repository, branch `hyperos-3.0.308`, at the
+same checkout path instead of extracting on each build server. Do not assign both
+repositories to that path at once. A working ROM still requires platform integration
+and device validation; this public repository alone is not a binary vendor tree.
 
 The ignore rules keep the usual extracted binaries out of routine commits. They
 are not a license grant or a substitute for reviewing files before publishing.
