@@ -1,0 +1,12 @@
+# Extracted proprietary payloads remain local.
+/proprietary/
+/firmware/
+*.so
+*.apk
+*.jar
+*.apex
+*.capex
+*.img
+*.bin
+*.ko
+__pycache__/
